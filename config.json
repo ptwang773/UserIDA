@@ -1,0 +1,96 @@
+{
+  "seed": 42,
+  "model": {
+    "base_model": "meta-llama/Meta-Llama-3-8B",
+    "attention_implementation": null,
+    "sft_merged": "outputs/sft_merged"
+  },
+  "data": {
+    "train_file": "data/samples.jsonl",
+    "max_length": 4096,
+    "append_global_legend": true,
+    "guidance_format": "natural"
+  },
+  "sft": {
+    "output_dir": "outputs/sft_adapter",
+    "epochs": 3,
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 81,
+    "learning_rate": 0.00005,
+    "weight_decay": 0.1,
+    "warmup_ratio": 0.1,
+    "lr_scheduler": "cosine",
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "eot_loss_weight": 1.0,
+    "logging_steps": 10,
+    "save_total_limit": 3,
+    "lora": {
+      "rank": 64,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj",
+        "lm_head"
+      ]
+    }
+  },
+  "rl": {
+    "output_dir": "outputs/rl_adapter",
+    "max_steps": 16615,
+    "num_generations": 4,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "max_completion_length": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "repetition_penalty": 1.0,
+    "learning_rate": 0.0000005,
+    "beta": 0.05,
+    "epsilon": 0.2,
+    "loss_type": "dapo",
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "save_steps": 500,
+    "use_vllm": true,
+    "vllm_host": "127.0.0.1",
+    "vllm_port": 8000,
+    "lora": {
+      "rank": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "reward": {
+      "url": "http://127.0.0.1:9000/score",
+      "timeout_seconds": 240,
+      "semantic_weight": 0.5,
+      "style_weight": 0.02,
+      "ai_weight": 0.05,
+      "margin": 0.1
+    }
+  },
+  "inference": {
+    "output_file": "outputs/predictions.jsonl",
+    "do_sample": false,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "repetition_penalty": 1.2,
+    "max_new_tokens": 4096
+  }
+}
