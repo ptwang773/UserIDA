@@ -215,7 +215,7 @@ The code is released under the [Apache License 2.0](LICENSE).
 ## 📖 Citation
 
 ```bibtex
-@article{wang2026intent,
+@article{wang2026userida,
   title={Intent Speaks Louder: Controllable User Simulation Beyond Response Imitation},
   author={Wang, Bo and Zhang, Ruixing and Liu, Yunqi and Zhang, Yang and Han, Liangzhe and Zhu, Tongyu and Sun, Leilei},
   journal={arXiv preprint arXiv:2608.09420},
