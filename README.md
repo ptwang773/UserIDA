@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-coming_soon-B31B1B?logo=arxiv&logoColor=white" alt="arXiv coming soon">
+  <a href="https://arxiv.org/abs/2608.09420"><img src="https://img.shields.io/badge/arXiv-2608.09420-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
   <a href="https://github.com/ptwang773/UserIDA"><img src="https://img.shields.io/badge/Code-UserIDA-181717?logo=github&logoColor=white" alt="Code"></a>
   <a href="https://huggingface.co/datasets/wangkevin02/LMSYS-USP"><img src="https://img.shields.io/badge/Dataset-LMSYS--USP-FFD21E?logo=huggingface&logoColor=black" alt="Dataset"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4CAF50" alt="License"></a>
@@ -27,13 +27,14 @@ fidelity, personal style, and dialogue coherence.
 
 - **[2026-08]** Initial public release of the Intent-SFT, intent-calibrated
   policy-optimization, and directive-conditioned inference code.
-- **[Coming soon]** The arXiv link and BibTeX entry will be added after the
-  public paper record becomes available.
+- **[2026-08]** Paper released on
+  [arXiv](https://arxiv.org/abs/2608.09420).
 
 ## 📦 Resources and Data
 
 | Resource | Description |
 | --- | --- |
+| [Paper](https://arxiv.org/abs/2608.09420) | *Intent Speaks Louder: Controllable User Simulation Beyond Response Imitation*. |
 | [LMSYS-USP](https://huggingface.co/datasets/wangkevin02/LMSYS-USP) | Public source corpus of profile-augmented human--LLM conversations derived from LMSYS-Chat-1M. |
 | [`data/samples.jsonl`](data/samples.jsonl) | Six compact turn-level examples, one for each canonical interaction intent. |
 | [`config.json`](config.json) | Central configuration for Intent-SFT, policy optimization, rewards, and inference. |
@@ -213,5 +214,11 @@ The code is released under the [Apache License 2.0](LICENSE).
 
 ## 📖 Citation
 
-The arXiv record is currently under moderation. The paper link and BibTeX entry
-will be added here once the public record is available.
+```bibtex
+@article{wang2026intent,
+  title={Intent Speaks Louder: Controllable User Simulation Beyond Response Imitation},
+  author={Wang, Bo and Zhang, Ruixing and Liu, Yunqi and Zhang, Yang and Han, Liangzhe and Zhu, Tongyu and Sun, Leilei},
+  journal={arXiv preprint arXiv:2608.09420},
+  year={2026}
+}
+```
