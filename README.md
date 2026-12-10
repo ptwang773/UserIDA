@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <strong>AAAI 2027 Main Technical Track</strong> · Poster presentation
+</p>
+
+<p align="center">
   <a href="https://arxiv.org/abs/2608.09420"><img src="https://img.shields.io/badge/arXiv-2608.09420-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
   <a href="https://github.com/ptwang773/UserIDA"><img src="https://img.shields.io/badge/Code-UserIDA-181717?logo=github&logoColor=white" alt="Code"></a>
   <a href="https://huggingface.co/datasets/wangkevin02/LMSYS-USP"><img src="https://img.shields.io/badge/Dataset-LMSYS--USP-FFD21E?logo=huggingface&logoColor=black" alt="Dataset"></a>
@@ -24,6 +28,9 @@ fidelity, personal style, and dialogue coherence.
 </p>
 
 ## 🔥 News
+
+- **[2026-12]** UserIDA was accepted to the AAAI 2027 Main Technical Track
+  and will be presented as a poster.
 
 - **[2026-08]** Initial public release of the Intent-SFT, intent-calibrated
   policy-optimization, and directive-conditioned inference code.
